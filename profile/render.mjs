@@ -17,6 +17,7 @@ for (const item of [...projects, ...links]) {
 const data = await loadData(username);
 const photo = await readPortrait(config);
 const { total, current, longest } = streaks(data.days);
+const duration = days => `${days.length} day${days.length === 1 ? '' : 's'}`;
 const prefix = data.sample ? 'Sample data. ' : '';
 const s = data.stats;
 const rows = [
@@ -30,7 +31,7 @@ const rows = [
     ['stats', 630, 420, prefix + `Past year on GitHub. ${s.commits} commits, ${s.prs} pull requests, ${s.issues} issues. ${s.stars} stars across ${s.repos} public repositories. ${s.followers} followers.`, c => stats(c, data)],
     ['languages', 630, 420, prefix + 'Languages by code size. ' + shares(data.languages).map(l => `${l.name} ${l.percent}%`).join(', '), c => languages(c, data)]
   ],
-  [['streak', 1280, 370, prefix + `${total} contributions from ${data.days[0].date} to ${data.days.at(-1).date}. Current streak ${current.length} days. Longest streak ${longest.length} days.`, c => calendar(c, data)]],
+  [['streak', 1280, 370, prefix + `${total} contributions from ${data.days[0].date} to ${data.days.at(-1).date}. Current streak ${duration(current)}. Longest streak ${duration(longest)}.`, c => calendar(c, data)]],
   [['projects', 1280, 106, 'Selected projects', projectHeading]],
   ...[0, 2].map(start => projects.slice(start, start + 2).map((item, offset) => [
     `project-${start + offset + 1}`, 630, 297,

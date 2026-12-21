@@ -44,7 +44,10 @@ for (const [, picture] of pictures) {
     assert.equal(svg.includes('Sample data'), sample && ['stats', 'languages', 'streak'].includes(id), name);
     assert.match(svg, /font-family:'JetBrains Mono'/, name);
     assert.match(svg, /url\(data:font\/woff2;base64,d09GMg/, name);
-    assert.doesNotMatch(svg, /url\((?!data:font\/woff2;base64,)|@import|:hover|NaN|undefined|Infinity/i, name);
+    // A WOFF2 payload can contain the letters "NAN" by chance. Only scan markup
+    // and CSS for invalid values, removing complete inline font URLs first.
+    const markup = svg.replace(/url\(data:font\/woff2;base64,[A-Za-z0-9+/]+={0,2}\)/g, '');
+    assert.doesNotMatch(markup, /url\(|@import|:hover|\b(?:NaN|undefined|Infinity)\b/i, name);
     assert.match(svg, /@keyframes /, name);
     assert.match(svg, /12s ease-in-out infinite/, name);
     assert.match(svg, /prefers-reduced-motion:reduce/, name);
