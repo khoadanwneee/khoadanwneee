@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 296 101" width="296" height="101" role="img">
+<title>Đặng Đăng Khoa · LinkedIn</title>
+<style>
+@font-face{font-family:'JetBrains Mono';font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAOgAA8AAAAAB2QAAANIAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhwoBmA/U1RBVDYAXBEICoQIgyMLFgABNgIkAygEIAWEHAcgG+IFEZWbi8l+JmRzyOr6jLki6horN8wTQdlrVP/owdOX1/+t6kxO0v1BMfONHYS9hN1D/wP45x9+fza0uc4vTkpbAvUBhbqd1OoFwPxfTm81ngfYpxOLEg00ukGf2ss6aqxhkW8dYwkeSIGGgWnD2AUv8EIESAEACEKAIJmK6AVLDnIgDRqNVrYADyAZAB0kClEI/TTdiL4qb0sFMMTsaRcngBhohCXQfLr0opzUAYUQJS/MbVbPBldoyiiTkHQP/SIpkQfZ+fIhaCF9AuQhdmz+K5ABAQqgkweTqh0YOgFi7akRFIOgkgYAAUABA2TAIEAGPJoAqQhQfJrSgoEMZTijkkFRMIDCgWecstM2qrglAUR+LhmpAbAAZAAssA44CaR4drKiyZB9JYWfOVU2a1NmSuHExaykxHqOROy8eX2jByJzH7r4fYq5TlJOtGKLz7nXKX63LuGOjW7BnNs9WMpQz31IUc5y8avZ3b173bG6s5uGGF1KnZUKqKK/S1dXJyvsuCKz29WagW4dHl0yV1x28YvMudBr8GeKtYO3BXMZ9kQbVR0BYfv+4u2vD5m/bE2HjXs2nbNt4hNlaDCql78jNKDs9IorKk4vWz6qtKJSRPGwwcBK5T51XupAKrY2aIjm/hGySlc/WKXk6BGKp+HUZbBB7uorqlY+XC3zV2g17H+5Z2iWC4eG0f6JtrJH/Mn8fcHBHAuXfezxydam0PihsSf1Ww1aC4g6Mtq1MrhM2WmVulF8fsF1efKuL1hwfd4869BC+IBPmBYPoBVoSZMGAbSS96tes9Q7dY3/gTGfAJ7e2bVFpT659WfV5dMuTeN8FACB/0hBqkP8DMXfH9oq7IZhLw8dJmgmaIW2/6Y2wHMEsKwm4AT+EpcZFLDMwiBeCFzgTQaEUpwASip2AUMthtR73SBGNlpJfUqQL0IgBZkgmlpg+Q0HXLQTOIjvqxBLIVuMIkh1gKkNGaJ4ZSzwQnaJcVRDYNENJiuU/i4o5UrFot59tUGjtiS6GI3QWEiepAJcNshtCqIlX4YDpYJnAasKilWwnGUmY47GkKmpdU0lhYtaQWLJlaqoVPN5gupM0OAc8sCd8hu0m38CX9JpK5eMlWwIAA==) format('woff2');unicode-range:U+49,U+4c,U+64,U+65,U+69,U+6b,U+6e}
+text{font-family:'JetBrains Mono',monospace;font-weight:600;font-variant-ligatures:none}
+@media (prefers-reduced-motion:no-preference){
+.flip{animation:flip 12s ease-in-out infinite backwards;transform-box:fill-box;transform-origin:center}
+@keyframes flip{0%,84%,100%{opacity:0;transform:scaleX(0) skewY(8deg)}4%{opacity:1;transform:scaleX(1.04)}6%,80%{opacity:1;transform:scaleX(1) skewY(0)}}
+.rise{animation:rise 12s ease-in-out infinite backwards;transform-box:fill-box;transform-origin:center}
+@keyframes rise{0%,84%,100%{opacity:0;transform:translateY(8px)}6%,80%{opacity:1;transform:translateY(0)}}
+.pop{animation:pop 12s ease-in-out infinite backwards;transform-box:fill-box;transform-origin:center}
+@keyframes pop{0%,84%,100%{opacity:0;transform:scale(.25)}2.5%{opacity:1;transform:scale(1.08)}6%,80%{opacity:1;transform:scale(1)}}
+.d21{animation-delay:210ms}.d35{animation-delay:350ms}.d53{animation-delay:530ms}.d64{animation-delay:640ms}.d75{animation-delay:750ms}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+svg:target *{animation:none!important}
+</style>
+<rect x="1" y="1" width="294" height="99" rx="22" fill="#112D4E" stroke="#284B72" stroke-width="2"/>
+<g class="flip d21"><g transform="translate(27 33) scale(1.46)"><path d="M2 2h20v20H2z M7 10v7 M7 6.7V7 M11 10v7 M11 13a3 3 0 0 1 6 0v4" fill="none" stroke="#A1C6F1" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g></g><g class="rise d35"><text x="82" y="60" font-size="26" fill="#F9F7F7" text-anchor="start">LinkedIn</text></g><rect x="246" y="47" width="7" height="7" rx="1" fill="#3F72AF" class="pop d53"/><rect x="255" y="47" width="7" height="7" rx="1" fill="#719FD1" class="pop d64"/><rect x="264" y="47" width="7" height="7" rx="1" fill="#A1C6F1" class="pop d75"/>
+</svg>

@@ -1,0 +1,74 @@
+{
+  "username": "khoadanwneee",
+  "name": "KHOA",
+  "fullName": "Đặng Đăng Khoa",
+  "role": "Backend developer building logistics software",
+  "location": "Ho Chi Minh City, Vietnam",
+  "photo": "portrait.png",
+  "about": [
+    { "message": "Build freight booking APIs for MAYWA", "date": "Today" },
+    { "message": "Explore load testing for Spring Boot services", "date": "This week" },
+    { "message": "Ship the sales review workflow for SmartLink", "date": "Nov 2026" },
+    { "message": "Build a waste sorting prototype with an ESP32", "date": "Mar 2024" }
+  ],
+  "stack": [
+    ["Java", "openjdk"], ["Spring Boot", "springboot"],
+    ["TypeScript", "typescript"], ["Node.js", "nodedotjs"],
+    ["NestJS", "nestjs"], ["Python", "python"],
+    ["FastAPI", "fastapi"], ["React", "react"],
+    ["PostgreSQL", "postgresql"], ["MySQL", "mysql"],
+    ["Redis", "redis"], ["Prisma", "prisma"],
+    ["Docker", "docker"], ["Linux", "linux"],
+    ["Git", "git"], ["Postman", "postman"]
+  ],
+  "projects": [
+    {
+      "name": "AidBridge",
+      "url": "https://github.com/phatnguyen975/AidBridge",
+      "description": "Matches disaster relief requests with nearby volunteers and supply hubs.",
+      "language": "Java",
+      "tags": ["Spring Boot", "PostGIS"],
+      "icon": "cross"
+    },
+    {
+      "name": "trend-scout",
+      "url": "https://github.com/khoadanwneee/trend-scout",
+      "description": "Sends a daily digest of trending repos and entry-level tech jobs in Vietnam.",
+      "language": "Python",
+      "tags": ["FastAPI", "Telegram"],
+      "icon": "trend"
+    },
+    {
+      "name": "Software-Design",
+      "url": "https://github.com/khoadanwneee/Software-Design",
+      "description": "UniHub handles workshop registration and offline QR check-in for students.",
+      "language": "TypeScript",
+      "tags": ["Node.js", "BullMQ"],
+      "icon": "qr"
+    },
+    {
+      "name": "SQL-Advance",
+      "url": "https://github.com/khoadanwneee/SQL-Advance",
+      "description": "PetCareX tracks appointments, vaccines and billing across veterinary clinics.",
+      "language": "JavaScript",
+      "tags": ["PostgreSQL", "Knex.js"],
+      "icon": "paw"
+    }
+  ],
+  "links": [
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/khoadanwneee" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/khoa-%C4%91%E1%BA%B7ng-%C4%91%C4%83ng-14ba5a186/" },
+    { "name": "Email", "icon": "email", "url": "mailto:ddkhoa9@gmail.com" },
+    { "name": "Portfolio", "icon": "portfolio", "url": "https://portfolio-nu-lyart-89.vercel.app/" }
+  ],
+  "colors": {
+    "light": {
+      "card": "#F9F7F7", "border": "#DBE2EF", "text": "#112D4E", "secondary": "#485F7C",
+      "squares": ["#E7EBF3", "#BDCEE6", "#85A9D3", "#3F72AF", "#112D4E"]
+    },
+    "dark": {
+      "card": "#112D4E", "border": "#284B72", "text": "#F9F7F7", "secondary": "#C0D1E8",
+      "squares": ["#203F63", "#3F72AF", "#719FD1", "#A1C6F1", "#DBE2EF"]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 296 101" width="296" height="101" role="img">
+<title>Đặng Đăng Khoa · Email</title>
+<style>
+@font-face{font-family:'JetBrains Mono';font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAOAAA8AAAAABugAAAMnAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVDYATBEICoMwgmkLEgABNgIkAyAEIAWEHAcgG4oFyB6FcbMTlUql2RpzxWM44uH9/fTc98sky66yjW+mAOPnSZJe5uqnpwwav0w58qG8/DeT3SKpkZJIlyngU7/Ao8Qr0QD/zbynTtWMdZ4AJU8SimEu9BfL1nw0lO5JYwGVYGuvVF3iAUlBa72CyX5nrbYZExc97ugxJ0nuMeNOFqAGIBBSBEGuCCps6BSyl5pdDC0S4P8/YIiuXNFbjW6E7lboAR4/l8qxCFJIu5uHg8NxgcCIBxKUsTL8kf0t4BMpWrI//+5A9kO8eZCX5/eBtKSPwJgUQWihoIeAOfqgUncTwOWt0Ez0QVAMgoYBgAAkkIEeBgE9EuGgQgtFpRCIWv4DxZqTtDa0shUIQIE4HqsPKAFaoAgewTOoHVig/x0hNVuO1XfX4aS60CENJbt7ZOI+x/XCa+zMFQv2vl496y5ohbBe43dKZ90nhJ05gvFzhGNYoks56Lph19GXjB+NIHB5CUYTt6cb+KjSCjOxk53Z/lquZ46RiePcrKMYX9WjA8rY89ZK65exSnzULmkoz8lvLKtbEOBZ5+81ndepldVfUS3vkpX2djYYh8VUpbqUhaWGe6fOc//j6jGK3KuTRdtFiyN7GzG6zvX0ygk+c1B087F3ttshImwppJt89nP18PFPjRGcX/uFegVFZsdvUq2znWdhsdZ2fek6u7UFG40DvJ5cFvMOS1xcljjwi0GXkIACzTYMgGNIK8YABKSN5PvKDVfq9KO/ajHMB+Dr1taVrf3RjU8/o/470vK3fQUUEPCLIECD+2eyAAQbpdWoFLwKj6RzcZt7CgPfIKBkAS2HaURPy1BQMYpBctqAV68UEL4OA0rPVsCIpR6X2EDKSq6kwZtjFQFqzADXp9l4G4AF59q0ELTK0E3QTCRTRkGkotYtk0K3RJ0EolZdcrRp1cZHEYUWokRtmsmVUujURaSkvEC+AgUIoOWLkilRVCZeuJtKj2aCzpDHD3m+P0mbdgM6t0nzAvkL4hUvuGKAPJSvs6YbKcii7Ql6dFNr2zTguWdCfDrtukTy40dF1E2tRwNfMm1a+H0wr98JQg8M1vavEAgCAAA=) format('woff2');unicode-range:U+45,U+61,U+69,U+6c,U+6d}
+text{font-family:'JetBrains Mono',monospace;font-weight:600;font-variant-ligatures:none}
+@media (prefers-reduced-motion:no-preference){
+.flip{animation:flip 12s ease-in-out infinite backwards;transform-box:fill-box;transform-origin:center}
+@keyframes flip{0%,84%,100%{opacity:0;transform:scaleX(0) skewY(8deg)}4%{opacity:1;transform:scaleX(1.04)}6%,80%{opacity:1;transform:scaleX(1) skewY(0)}}
+.rise{animation:rise 12s ease-in-out infinite backwards;transform-box:fill-box;transform-origin:center}
+@keyframes rise{0%,84%,100%{opacity:0;transform:translateY(8px)}6%,80%{opacity:1;transform:translateY(0)}}
+.pop{animation:pop 12s ease-in-out infinite backwards;transform-box:fill-box;transform-origin:center}
+@keyframes pop{0%,84%,100%{opacity:0;transform:scale(.25)}2.5%{opacity:1;transform:scale(1.08)}6%,80%{opacity:1;transform:scale(1)}}
+.d42{animation-delay:420ms}.d56{animation-delay:560ms}.d74{animation-delay:740ms}.d85{animation-delay:850ms}.d96{animation-delay:960ms}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+svg:target *{animation:none!important}
+</style>
+<rect x="1" y="1" width="294" height="99" rx="22" fill="#112D4E" stroke="#284B72" stroke-width="2"/>
+<g class="flip d42"><g transform="translate(27 33) scale(1.46)"><path d="M2 5h20v14H2z M2 5l10 8L22 5" fill="none" stroke="#A1C6F1" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g></g><g class="rise d56"><text x="82" y="60" font-size="26" fill="#F9F7F7" text-anchor="start">Email</text></g><rect x="246" y="47" width="7" height="7" rx="1" fill="#3F72AF" class="pop d74"/><rect x="255" y="47" width="7" height="7" rx="1" fill="#719FD1" class="pop d85"/><rect x="264" y="47" width="7" height="7" rx="1" fill="#A1C6F1" class="pop d96"/>
+</svg>

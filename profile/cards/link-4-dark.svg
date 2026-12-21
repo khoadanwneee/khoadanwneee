@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 296 101" width="296" height="101" role="img">
+<title>Đặng Đăng Khoa · Portfolio</title>
+<style>
+@font-face{font-family:'JetBrains Mono';font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAO4AA8AAAAAB2gAAANeAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhwoBmA/U1RBVDYAZBEICoQEgyoLFgABNgIkAygEIAWEHAcgG/EFyC4GHFemRutCF6OLrm/qxfDOjwqD/6f9fr/2mftsBnGveFWpJqFbhUQjJEIyDZGO//SzZX7eTl+MgrxUQOIfXSGs8ibM4GjxwHM//y7r+PTZcKNRWhSPIrG07Il8AE9a5AJSfv8DxJYdOpcu0ge2HcloxqOg9euSniopKQroCVq//URenyL18Qn1h7ELXAIkAmkAQCRJcEmlwCtjMOr0MguBLgL8CLTwDRrYp8KDtMkIXEAfL4ouoRIUWBhywOh2zQVGYoEhxZLKn2GkBcAzjDTFnu8X3DPiXQX6+n+HBfYFVWJEkgzkEahjl7WmiQC2j1I9oYQYRyySBYAAGHAgjyOQJzIFyJLFgSkqiB6uQdNH6btuyYJ5s6ZNJRBG9FEJgAeQF685BbgGSGNmAKxnECHE0IkKqTzPy8kwzWWzYuH49ZXry4tnmgvH74T+NyYzOK+gw3cWCx9uAIGPBtXo6VoZ6eHbm9Ly6OCEhWWpdrTeZ9GovzD5XDj2xJx4AAePLEogzG5NMfB1YbRwND4MCjMXH7CwG56a+hm5jBM4OM79+g6FhssT48MVKDS122akOzQ2JgSLjQ7thsf+Be1CcXJFfva6etXyy6Lwffd+g4ndxXQDmR/vaaGnnu3plRV8fYTcfOycbTcReKWTFkFYbfxEPFarCEpKlmfYuElEfvPK4HlsQjIXHLQhmcA2YSXAkY1jbFl2eVaZUi91bbeVTAYGdWHloOkXFWbYzKLZxabFN/RWxUJnEHg9XKbsHaZdXKYd7KfAAiIQl6qQBZgAVnN8BKwRlfzv3dTwmv/pJPcbeH06Wwjrv17+HPFxjJbWrYszAMLvVKDSwrzFExBYhi8b5S6ai2JkNmqNpqOyX/IF7xAB3gkknUN8DjjHgLeHRPEUcA+/UiAdzoHJcAacAVv9UTuIKTEhxLWpqRGkKYBoJunPOwsPZuAMpIzSNJHSQ+RKKCFqGk3SKTWJ10AKMWqUBWeE8zFLyQCJh9NTKKbUoBHS3rXXo0OPbt3a9PUaES9iTjR/NbVmelINoxL2XNy+PQGuTruG02Ts9ehy/SpzJVTZwXz+lIYwo6UkH+sPa4YZDVxDL6tpzmNN6jQK16nTJtRap5mMr9UbHuW3wrh+d5D04FjyfiYQCAAAAA==) format('woff2');unicode-range:U+50,U+66,U+69,U+6c,U+6f,U+72,U+74}
+text{font-family:'JetBrains Mono',monospace;font-weight:600;font-variant-ligatures:none}
+@media (prefers-reduced-motion:no-preference){
+.flip{animation:flip 12s ease-in-out infinite backwards;transform-box:fill-box;transform-origin:center}
+@keyframes flip{0%,84%,100%{opacity:0;transform:scaleX(0) skewY(8deg)}4%{opacity:1;transform:scaleX(1.04)}6%,80%{opacity:1;transform:scaleX(1) skewY(0)}}
+.rise{animation:rise 12s ease-in-out infinite backwards;transform-box:fill-box;transform-origin:center}
+@keyframes rise{0%,84%,100%{opacity:0;transform:translateY(8px)}6%,80%{opacity:1;transform:translateY(0)}}
+.pop{animation:pop 12s ease-in-out infinite backwards;transform-box:fill-box;transform-origin:center}
+@keyframes pop{0%,84%,100%{opacity:0;transform:scale(.25)}2.5%{opacity:1;transform:scale(1.08)}6%,80%{opacity:1;transform:scale(1)}}
+.d63{animation-delay:630ms}.d77{animation-delay:770ms}.d95{animation-delay:950ms}.d106{animation-delay:1060ms}.d117{animation-delay:1170ms}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+svg:target *{animation:none!important}
+</style>
+<rect x="1" y="1" width="294" height="99" rx="22" fill="#112D4E" stroke="#284B72" stroke-width="2"/>
+<g class="flip d63"><g transform="translate(27 33) scale(1.46)"><path d="M2 4h20v16H2z M2 9h20 M5 6.5h.2 M8 6.5h.2 M11 17l4-5 M10 12l-3 2.5 2 1.5 M16 13l2 1.5-3 2.5" fill="none" stroke="#A1C6F1" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g></g><g class="rise d77"><text x="82" y="60" font-size="26" fill="#F9F7F7" text-anchor="start">Portfolio</text></g><rect x="246" y="47" width="7" height="7" rx="1" fill="#3F72AF" class="pop d95"/><rect x="255" y="47" width="7" height="7" rx="1" fill="#719FD1" class="pop d106"/><rect x="264" y="47" width="7" height="7" rx="1" fill="#A1C6F1" class="pop d117"/>
+</svg>
