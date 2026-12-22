@@ -36,14 +36,14 @@
     <source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/stats-light.svg#still">
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-    <img src="profile/cards/stats-light.svg" width="49%" alt="Past year on GitHub. 368 commits, 28 pull requests, 101 issues. 0 stars across 9 public repositories. 3 followers.">
+    <img src="profile/cards/stats-light.svg" width="49%" alt="Past year on GitHub. 368 commits, 28 pull requests, 101 issues. 0 stars across 10 public repositories. 3 followers.">
   </picture>
   <picture>
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg#still">
     <source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/languages-light.svg#still">
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-    <img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size. TypeScript 33%, JavaScript 32%, CSS 19%, PLpgSQL 5%, Java 4%, Other 7%">
+    <img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size. JavaScript 33%, TypeScript 33%, CSS 19%, PLpgSQL 4%, Java 4%, Other 7%">
   </picture>
 </p>
 
@@ -53,7 +53,7 @@
     <source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/streak-light.svg#still">
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-    <img src="profile/cards/streak-light.svg" width="100%" alt="507 contributions from 2025-12-21 to 2026-12-21. Current streak 1 day. Longest streak 7 days.">
+    <img src="profile/cards/streak-light.svg" width="100%" alt="507 contributions from 2025-12-21 to 2026-12-22. Current streak 0 days. Longest streak 7 days.">
   </picture>
 </p>
 
