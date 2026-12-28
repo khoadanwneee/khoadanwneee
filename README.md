@@ -36,7 +36,7 @@
     <source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/stats-light.svg#still">
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-    <img src="profile/cards/stats-light.svg" width="49%" alt="Past year on GitHub. 369 commits, 28 pull requests, 101 issues. 0 stars across 10 public repositories. 3 followers.">
+    <img src="profile/cards/stats-light.svg" width="49%" alt="Past year on GitHub. 355 commits, 28 pull requests, 101 issues. 0 stars across 10 public repositories. 3 followers.">
   </picture>
   <picture>
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg#still">
@@ -53,7 +53,7 @@
     <source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/streak-light.svg#still">
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-    <img src="profile/cards/streak-light.svg" width="100%" alt="508 contributions from 2025-12-21 to 2026-12-26. Current streak 0 days. Longest streak 7 days.">
+    <img src="profile/cards/streak-light.svg" width="100%" alt="494 contributions from 2025-12-28 to 2026-12-28. Current streak 0 days. Longest streak 7 days.">
   </picture>
 </p>
 
