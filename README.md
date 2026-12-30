@@ -53,7 +53,7 @@
     <source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/streak-light.svg#still">
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-    <img src="profile/cards/streak-light.svg" width="100%" alt="494 contributions from 2025-12-28 to 2026-12-29. Current streak 0 days. Longest streak 7 days.">
+    <img src="profile/cards/streak-light.svg" width="100%" alt="494 contributions from 2025-12-28 to 2026-12-30. Current streak 0 days. Longest streak 7 days.">
   </picture>
 </p>
 
